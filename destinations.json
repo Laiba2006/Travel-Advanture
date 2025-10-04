@@ -1,0 +1,112 @@
+{
+  "destinations": [
+    {
+      "title": "Switzerland",
+      "description": "Nestled in the Alps, Switzerland offers breathtaking valleys, waterfalls, and charming wooden chalets — perfect for nature lovers.",
+      "image": "https://media.istockphoto.com/id/1364217752/photo/lauterbrunnen-valley-switzerland.jpg?s=612x612&w=0&k=20&c=aB7YIkBfiexVtQhh0WJ-4NP95O8_AVqEpPCwPA-3hiQ=",
+      "button": "Discover Switzerland",
+      "holidays": "Best to visit: June – September",
+      "location": "Europe",
+      "activities": "Hiking, Skiing, Lake Cruises"
+    },
+    {
+      "title": "Thailand",
+      "description": "Shimmering temples, golden spires, bustling markets, and riverside city lights make Thailand a perfect blend of tradition, culture, and vibrant nightlife..",
+      "image": "https://t4.ftcdn.net/jpg/00/98/44/37/360_F_98443741_G8VlrLoRGWUSA3cGgw36RqEiBkfVR9pX.jpg",
+      "button": "Discover Thailand",
+      "holidays": "Best to visit: November – February",
+      "location": "Asia",
+      "activities": "Beach Parties, Temples, Street Food"
+    },
+    {
+      "title": "Australia",
+      "description": "Iconic Sydney Opera House by the harbor at sunset — Australia welcomes you with world-famous landmarks and endless adventures.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPo5yT4ABvRcbkEzHo_lvwZfTB7rT_yVkFkQ&s",
+      "button": "Discover Australia",
+      "holidays": "Best to visit: December – February",
+      "location": "Oceania",
+      "activities": "Diving, Wildlife Tours, Surfing"
+    },
+    {
+      "title": "Japan",
+      "description": "Traditional temples set against majestic mountain views — Japan is where ancient culture gracefully meets breathtaking natural landscapes.",
+      "image": "https://images.pexels.com/photos/402028/pexels-photo-402028.jpeg?cs=srgb&dl=pexels-belle-co-99483-402028.jpg&fm=jpg",
+      "button": "Discover Japan",
+      "holidays": "Best to visit: March (Cherry Blossom)",
+      "location": "Asia",
+      "activities": "Temples, Technology, Food Tours"
+    },
+    {
+      "title": "Amazon Rainforest",
+      "description": "Misty jungles filled with lush greenery, exotic wildlife, and hidden rivers — the Amazon is nature’s most mysterious and thrilling adventure.",
+      "image": "https://images.pexels.com/photos/2739664/pexels-photo-2739664.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500",
+      "button": "Join Expedition",
+      "holidays": "Best to visit: June – October",
+      "location": "South America",
+      "activities": "Jungle Tours, Birdwatching, Canoeing"
+    },
+    {
+      "title": "Northern Lights",
+      "description": "Dancing green auroras across endless starry skies — experience one of nature’s most magical and breathtaking light shows in the Arctic.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQzvKfzp4PC3PpqupFo-4X7Yg0wp5GfY5VwQ&s",
+      "button": "Discover Northern Lights",
+      "holidays": "Best to visit: September – March",
+      "location": "Scandinavia",
+      "activities": "Aurora Watching, Ice Hotels, Husky Rides"
+    },
+    {
+      "title": "Canada",
+      "description": "From snowy peaks to vibrant cities, Canada is a land of majestic landscapes and cultural diversity.",
+      "image": "https://plus.unsplash.com/premium_photo-1694475393287-88027e0fbde4?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2FuYWRhfGVufDB8fDB8fHww",
+      "button": "Discover Canada",
+      "holidays": "Best to visit: June – October",
+      "location": "North America",
+      "activities": "Road Trips, Waterfalls, Hiking"
+    },
+    {
+      "title": "Italy",
+      "description": "Colorful coastlines, ancient ruins, and delicious pasta — Italy is beauty, history, and flavor all in one.",
+      "image": "https://t4.ftcdn.net/jpg/01/27/49/31/360_F_127493142_sUQRrtZs9eNwfCidvebg4I9lIjfWTtVB.jpg",
+      "button": "Discover Italy",
+      "holidays": "Best to visit: April – June, September – October",
+      "location": "Europe",
+      "activities": "Food Tours, Beaches, Ancient Ruins"
+    },
+    {
+      "title": "France",
+      "description": "Eiffel Tower, charming streets, and world-class art — France is elegance and romance at its finest.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT79lMmLbkyF2Dj2u1pNmWrjlUZfAjDQak0VA&s",
+      "button": "Discover France",
+      "holidays": "Best to visit: April – June, September",
+      "location": "Europe",
+      "activities": "Museums, Wine Tours, Fashion"
+    },
+    {
+      "title": "Dubai",
+      "description": "Towering skyscrapers, golden deserts, and luxury shopping malls make Dubai a modern marvel in the Middle East.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjfEVWVqmdR82XU2f9eUuDJ_NMbmamzi0TZQ&s",
+      "button": "Discover Dubai",
+      "holidays": "Best to visit: November – March",
+      "location": "Middle East",
+      "activities": "Desert Safari, Shopping, Skyscrapers"
+    },
+    {
+      "title": "Maldives",
+      "description": "Crystal-clear lagoons, coral reefs, and dreamy overwater villas — Maldives is paradise on Earth.",
+      "image": "https://t3.ftcdn.net/jpg/03/34/77/78/360_F_334777839_Y7Y5P8FFY5WFo7sTwjeT0vxDbTGxhIo5.jpg",
+      "button": "Discover Maldives",
+      "holidays": "Best to visit: November – April",
+      "location": "Asia",
+      "activities": "Snorkeling, Relaxing, Luxury Resorts"
+    },
+    {
+      "title": "Turkey",
+      "description": "Cappadocia’s hot air balloons, grand bazaars, and a blend of cultures make Turkey a magical destination.",
+      "image": "https://plus.unsplash.com/premium_photo-1661955588369-b0d28de38b45?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8dHVya2V5fGVufDB8fDB8fHww",
+      "button": "Discover Turkey",
+      "holidays": "Best to visit: April – May, September – November",
+      "location": "Eurasia",
+      "activities": "Hot Air Balloons, Ruins, Bazaars"
+    }
+  ]
+}

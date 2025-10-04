@@ -1,0 +1,91 @@
+{
+  "destinations": [
+    {
+      "title": "Swiss Alps Expedition",
+      "description": "Experience the breathtaking beauty of the Swiss Alps with our guided hiking tours.",
+      "duration": "7 days",
+      "groupSize": "8-12 people",
+      "price": "1299",
+      "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80",
+      "alt": "Swiss Alps"
+    },
+    {
+      "title": "Tropical Paradise Getaway",
+      "description": "Relax on pristine beaches and explore vibrant coral reefs in this island paradise.",
+      "duration": "5 days",
+      "groupSize": "4-10 people",
+      "price": "899",
+      "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80",
+      "alt": "Tropical Beach"
+    },
+    {
+      "title": "Safari Adventure",
+      "description": "Witness incredible wildlife in their natural habitat on this African safari experience.",
+      "duration": "10 days",
+      "groupSize": "6-12 people",
+      "price": "1899",
+      "image": "https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-4.0.3&auto=format&fit=crop&w=1348&q=80",
+      "alt": "African Safari"
+    },
+    {
+      "title": "Japanese Cultural Journey",
+      "description": "Immerse yourself in the rich culture and traditions of Japan from temples to technology.",
+      "duration": "14 days",
+      "groupSize": "8-15 people",
+      "price": "2199",
+      "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80",
+      "alt": "Japanese Temple"
+    },
+    {
+      "title": "Amazon Rainforest Expedition",
+      "description": "Explore the world's largest rainforest with expert guides and unique wildlife encounters.",
+      "duration": "8 days",
+      "groupSize": "6-10 people",
+      "price": "1499",
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1351&q=80",
+      "alt": "Amazon Rainforest"
+    },
+    {
+      "title": "Northern Lights Adventure",
+      "description": "Chase the magical Aurora Borealis in the Arctic wilderness of Scandinavia.",
+      "duration": "6 days",
+      "groupSize": "4-8 people",
+      "price": "1699",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe7_J67xHQyi1cxYNuvHm-qYWeLyMMKs0Qmw&s",
+      "alt": "Northern Lights"
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Sarah Johnson",
+      "trip": "Swiss Alps Expedition",
+      "comment": "This was the most incredible hiking experience of my life. The guides were knowledgeable and the scenery was absolutely breathtaking. I can't wait to book my next adventure!",
+      "rating": 5,
+      "avatar": "https://randomuser.me/api/portraits/women/65.jpg"
+    },
+    {
+      "name": "Michael Chen",
+      "trip": "Japanese Cultural Journey",
+      "comment": "An absolutely transformative experience. The perfect balance of traditional culture and modern attractions. The food was incredible and our guide made us feel like family.",
+      "rating": 5,
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg"
+    },
+    {
+      "name": "Emma Rodriguez",
+      "trip": "Amazon Rainforest Expedition",
+      "comment": "I've never felt more connected to nature. Seeing wildlife in their natural habitat was humbling. The accommodations were surprisingly comfortable given the remote location.",
+      "rating": 4.5,
+      "avatar": "https://randomuser.me/api/portraits/women/44.jpg"
+    },
+    {
+      "name": "James Wilson",
+      "trip": "Northern Lights Adventure",
+      "comment": "Witnessing the Aurora Borealis has been on my bucket list for years, and this trip exceeded all expectations. The guides knew exactly where to go for the best views.",
+      "rating": 5,
+      "avatar": "https://randomuser.me/api/portraits/men/76.jpg"
+    }
+  ]
+
+  
+}
+

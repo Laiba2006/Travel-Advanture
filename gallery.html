@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel Adventure Gallery</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="navbar"></div>
+  
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <h2 class="section-title text-center" data-aos="fade-up">Our Adventure Gallery</h2>
+      <p class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">Explore breathtaking moments from our travels around the world</p>
+      
+      <div class="gallery-filter" data-aos="fade-up" data-aos-delay="200">
+        <button class="btn btn-outline-primary active" data-filter="all">All Adventures</button>
+        <button class="btn btn-outline-primary" data-filter="mountains">Mountains</button>
+        <button class="btn btn-outline-primary" data-filter="beaches">Beaches</button>
+        <button class="btn btn-outline-primary" data-filter="forests">Forests</button>
+        <button class="btn btn-outline-primary" data-filter="cultural">Cultural</button>
+        <button class="btn btn-outline-primary" data-filter="favorites">Favorites</button>
+      </div>
+      
+      <div class="row gallery-container">
+        <div class="col-lg-4 col-md-6 gallery-item" data-category="mountains">
+          <div class="position-relative">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Mountain Adventure" class="gallery-img">
+              <div class="gallery-category">Mountains</div>
+              <div class="gallery-caption">
+                <h4>Himalayan Trek</h4>
+                <p>Beautiful sunrise over the Himalayas</p>
+              </div>
+              <div class="gallery-like"><i class="far fa-heart"></i></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 gallery-item" data-category="beaches">
+          <div class="position-relative">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Beach Paradise" class="gallery-img">
+              <div class="gallery-category">Beaches</div>
+              <div class="gallery-caption">
+                <h4>Tropical Paradise</h4>
+                <p>White sandy beaches in Thailand</p>
+              </div>
+              <div class="gallery-like"><i class="far fa-heart"></i></div>
+            </div>
+          </div>
+        </div>
+        
+       
+        <div class="col-lg-4 col-md-6 gallery-item" data-category="forests">
+          <div class="position-relative">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Forest Exploration" class="gallery-img">
+              <div class="gallery-category">Forests</div>
+              <div class="gallery-caption">
+                <h4>Amazon Rainforest</h4>
+                <p>Exploring the dense Amazon jungle</p>
+              </div>
+              <div class="gallery-like"><i class="far fa-heart"></i></div>
+            </div>
+          </div>
+        </div>
+        
+        
+        <div class="col-lg-4 col-md-6 gallery-item" data-category="cultural">
+          <div class="position-relative">
+            <div class="gallery-img-container">
+              <img src="https://media.istockphoto.com/id/500828709/photo/the-great-torii-of-itsukushima-shrine.jpg?s=612x612&w=0&k=20&c=pjrbgZg2FENx9VaXM6UsIQ0u32v-3Xq5GvyxHDX1Z4U=" alt="Cultural Experience" class="gallery-img">
+              <div class="gallery-category">Cultural</div>
+              <div class="gallery-caption">
+                <h4>Japanese Temple</h4>
+                <p>Ancient temples in Kyoto</p>
+              </div>
+              <div class="gallery-like"><i class="far fa-heart"></i></div>
+            </div>
+          </div>
+        </div>
+        
+        
+        <div class="col-lg-4 col-md-6 gallery-item" data-category="mountains">
+          <div class="position-relative">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Alpine Adventure" class="gallery-img">
+              <div class="gallery-category">Mountains</div>
+              <div class="gallery-caption">
+                <h4>Alpine Adventure</h4>
+                <p>Climbing the Swiss Alps</p>
+              </div>
+              <div class="gallery-like"><i class="far fa-heart"></i></div>
+            </div>
+          </div>
+        </div>
+        
+        
+        <div class="col-lg-4 col-md-6 gallery-item" data-category="beaches">
+          <div class="position-relative">
+            <div class="gallery-img-container">
+               <img src="https://media.istockphoto.com/id/1133073540/photo/tropical-beach-and-beautiful-sunrise-view-in-punta-cana-bay-dominican-republic.jpg?s=612x612&w=0&k=20&c=YsLPlxvmgdx4DOjxB3VFYju6pMqTARvYwy4KkfnM09c=" alt="Cultural Experience" class="gallery-img">
+              <div class="gallery-category">Beaches</div>
+              <div class="gallery-caption">
+                <h4>Caribbean Sunset</h4>
+                <p>Beautiful sunset in the Caribbean</p>
+              </div>
+              <div class="gallery-like"><i class="far fa-heart"></i></div>
+            </div>
+          </div>
+        </div>
+        
+        
+        <div class="col-lg-4 col-md-6 gallery-item" data-category="forests">
+          <div class="position-relative">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Forest Hike" class="gallery-img">
+              <div class="gallery-category">Forests</div>
+              <div class="gallery-caption">
+                <h4>Forest Hike</h4>
+                <p>Hiking through Pacific Northwest forests</p>
+              </div>
+              <div class="gallery-like"><i class="far fa-heart"></i></div>
+            </div>
+          </div>
+        </div>
+        
+        
+        <div class="col-lg-4 col-md-6 gallery-item" data-category="cultural">
+          <div class="position-relative">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cultural Festival" class="gallery-img">
+              <div class="gallery-category">Cultural</div>
+              <div class="gallery-caption">
+                <h4>Local Festival</h4>
+                <p>Traditional festival in Bali</p>
+              </div>
+              <div class="gallery-like"><i class="far fa-heart"></i></div>
+            </div>
+          </div>
+        </div>
+        
+        
+        <div class="col-lg-4 col-md-6 gallery-item" data-category="mountains">
+          <div class="position-relative">
+            <div class="gallery-img-container">
+              <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Mountain Summit" class="gallery-img">
+              <div class="gallery-category">Mountains</div>
+              <div class="gallery-caption">
+                <h4>Rocky Mountains</h4>
+                <p>Summit view in Colorado</p>
+              </div>
+              <div class="gallery-like"><i class="far fa-heart"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      </div>
+
+  
+
+      <div class="gallery-stats" data-aos="fade-up">
+        <div class="row">
+          <div class="col-md-3 col-6 stat-item">
+            <div class="stat-number">250+</div>
+            <div class="stat-label">Adventures</div>
+          </div>
+          <div class="col-md-3 col-6 stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Countries</div>
+          </div>
+          <div class="col-md-3 col-6 stat-item">
+            <div class="stat-number">10K+</div>
+            <div class="stat-label">Photos</div>
+          </div>
+          <div class="col-md-3 col-6 stat-item">
+            <div class="stat-number">5+</div>
+            <div class="stat-label">Continents</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="lightbox" id="lightbox">
+    <div class="close-lightbox" id="close-lightbox"><i class="fas fa-times"></i></div>
+    <div class="lightbox-content">
+      <img src="" alt="" class="lightbox-img" id="lightbox-img">
+      <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+    <div class="lightbox-nav">
+      <button id="prev-btn"><i class="fas fa-chevron-left"></i></button>
+      <button id="next-btn"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+  
+  <div id="footer"></div>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="css/script.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+    
+    document.addEventListener('DOMContentLoaded', function() {
+      const filterButtons = document.querySelectorAll('.gallery-filter .btn');
+      const galleryItems = document.querySelectorAll('.gallery-item');
+      const likeButtons = document.querySelectorAll('.gallery-like');
+      
+      likeButtons.forEach(button => {
+        button.addEventListener('click', function(e) {
+          e.stopPropagation();
+          this.classList.toggle('active');
+          this.querySelector('i').classList.toggle('far');
+          this.querySelector('i').classList.toggle('fas');
+        });
+      });
+      
+      filterButtons.forEach(button => {
+        button.addEventListener('click', function() {
+          filterButtons.forEach(btn => btn.classList.remove('active'));
+          this.classList.add('active');
+          const filterValue = this.getAttribute('data-filter');
+          galleryItems.forEach(item => {
+            if (filterValue === 'all') {
+              item.style.display = 'block';
+            } else if (filterValue === 'favorites') {
+              const isFavorite = item.querySelector('.gallery-like').classList.contains('active');
+              item.style.display = isFavorite ? 'block' : 'none';
+            } else {
+              const itemCategory = item.getAttribute('data-category');
+              item.style.display = (itemCategory === filterValue) ? 'block' : 'none';
+            }
+          });
+        });
+      });
+      
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = document.getElementById('lightbox-img');
+      const lightboxCaption = document.getElementById('lightbox-caption');
+      const closeLightbox = document.getElementById('close-lightbox');
+      const prevBtn = document.getElementById('prev-btn');
+      const nextBtn = document.getElementById('next-btn');
+      
+      let currentImageIndex = 0;
+      const images = Array.from(galleryItems).map(item => ({
+        src: item.querySelector('img').src,
+        title: item.querySelector('h4').textContent,
+        description: item.querySelector('p').textContent
+      }));
+      
+      galleryItems.forEach((item, index) => {
+        item.addEventListener('click', function() {
+          currentImageIndex = index;
+          updateLightbox();
+          lightbox.style.display = 'flex';
+          document.body.style.overflow = 'hidden'; 
+        });
+      });
+      
+      closeLightbox.addEventListener('click', function() {
+        lightbox.style.display = 'none';
+        document.body.style.overflow = 'auto';
+      });
+      
+      prevBtn.addEventListener('click', function() {
+        currentImageIndex = (currentImageIndex - 1 + images.length) % images.length;
+        updateLightbox();
+      });
+      
+      nextBtn.addEventListener('click', function() {
+        currentImageIndex = (currentImageIndex + 1) % images.length;
+        updateLightbox();
+      });
+      
+      function updateLightbox() {
+        lightboxImg.src = images[currentImageIndex].src;
+        lightboxCaption.innerHTML = `<h3>${images[currentImageIndex].title}</h3><p>${images[currentImageIndex].description}</p>`;
+      }
+      
+      document.addEventListener('keydown', function(e) {
+        if (lightbox.style.display === 'flex') {
+          if (e.key === 'ArrowLeft') {
+            currentImageIndex = (currentImageIndex - 1 + images.length) % images.length;
+            updateLightbox();
+          } else if (e.key === 'ArrowRight') {
+            currentImageIndex = (currentImageIndex + 1) % images.length;
+            updateLightbox();
+          } else if (e.key === 'Escape') {
+            lightbox.style.display = 'none';
+            document.body.style.overflow = 'auto';
+          }
+        }
+      });
+    });
+  </script>
+</body>
+</html>

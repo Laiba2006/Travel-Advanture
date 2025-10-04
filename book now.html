@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Adventure</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="navbar"></div>
+    <div class="container booking">
+      <div class="header">
+        <h1>Book Your Adventure</h1>
+        <p>
+          Choose from our exciting travel experiences and embark on the journey
+          of a lifetime
+        </p>
+      </div>
+
+      <div class="content">
+        <div class="adventure-selection">
+          <h2 class="section-title">Select Your Adventure</h2>
+
+          <div class="adventure-card selected" data-price="299">
+            <h3 class="card-title" >Switzerland</h3>
+            <p>
+              Embark on a 5-day journey through Switzerland’s snowy peaks, crystal-clear lakes, and charming alpine villages guided by experts for an unforgettable adventure.
+            </p>
+            <div class="adventure-details">
+              <span>Duration: 5 days</span>
+              <span>Difficulty: Moderate</span>
+            </div>
+            <div class="adventure-price">$299</div>
+          </div>
+
+          <div class="adventure-card" data-price="459">
+            <h3  class="card-title" >Thailand</h3>
+            <p>
+             Discover Thailand with a 7-day adventure explore golden temples, vibrant street markets, tropical islands, and rich cultural heritage with expert guides.
+            </p>
+            <div class="adventure-details">
+              <span>Duration: 7 days</span>
+              <span>Difficulty: Easy</span>
+            </div>
+            <div class="adventure-price">$459</div>
+          </div>
+
+          <div class="adventure-card" data-price="389">
+            <h3 class="card-title" >Australia</h3>
+            <p>
+            Experience a 4-day adventure across Australia from iconic Sydney sights to golden beaches, rugged outback trails, and vibrant wildlife encounters with expert guides.
+            </p>
+            <div class="adventure-details">
+              <span>Duration: 4 days</span>
+              <span>Difficulty: Moderate</span>
+            </div>
+            <div class="adventure-price">$389</div>
+          </div>
+
+          <div class="adventure-card" data-price="599">
+            <h3 class="card-title" >japan</h3>
+            <p>
+             Explore Japan in 6 days from ancient temples and serene gardens to snow-capped mountains and bustling city life, guided for an unforgettable cultural journey.
+            </p>
+            <div class="adventure-details">
+              <span>Duration: 6 days</span>
+              <span>Difficulty: Challenging</span>
+            </div>
+            <div class="adventure-price">$599</div>
+          </div>
+        </div>
+
+        <div class="booking-form">
+          <h2 class="section-title">Booking Details</h2>
+
+          <form id="bookingForm">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input
+                type="text"
+                id="fullName"
+                required
+                placeholder="Enter your full name"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                required
+                placeholder="Enter your email"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                required
+                placeholder="Enter your phone number"
+              />
+            </div>
+
+            <div class="date-group">
+              <div class="form-group">
+                <label for="startDate">Start Date</label>
+                <input type="date" id="startDate" required />
+              </div>
+
+              <div class="form-group">
+                <label for="endDate">End Date</label>
+                <input type="date" id="endDate" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="participants">Number of Participants</label>
+              <select id="participants" required>
+                <option value="">Select number</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5">5+ People</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="specialRequests">Special Requests</label>
+              <input
+                type="text"
+                id="specialRequests"
+                placeholder="Any special requirements or requests"
+              />
+            </div>
+
+            <div class="summary">
+              <h3 class="section-title">Booking Summary</h3>
+              <div class="summary-item">
+                <span>Adventure:</span>
+                <span id="summary-adventure">Mountain Trekking Expedition</span>
+              </div>
+              <div class="summary-item">
+                <span>Price per person:</span>
+                <span id="summary-price">$299</span>
+              </div>
+              <div class="summary-item">
+                <span>Participants:</span>
+                <span id="summary-participants">1</span>
+              </div>
+              <div class="summary-item">
+                <span>Duration:</span>
+                <span id="summary-duration">5 days</span>
+              </div>
+              <div class="summary-total">
+                <span>Total Amount:</span>
+                <span id="summary-total">$299</span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-explore">Book Now</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="confirmation" id="confirmation">
+        <div class="confirmation-icon">✓</div>
+        <h2 class="card-title">Booking Confirmed!</h2>
+        <p>
+          Thank you for booking your adventure with us. We've sent a
+          confirmation email with all the details.
+        </p>
+        <p>Our team will contact you within 24 hours to discuss next steps.</p>
+        <button class="btn btn-explore" onclick="resetForm()">
+          Book Another Adventure
+        </button>
+      </div>
+    </div>
+    <div id="footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="css/script.js"></script>
+    <script>
+      const adventureCards = document.querySelectorAll(".adventure-card");
+      const summaryAdventure = document.getElementById("summary-adventure");
+      const summaryPrice = document.getElementById("summary-price");
+      const summaryDuration = document.getElementById("summary-duration");
+      const participantsSelect = document.getElementById("participants");
+      const summaryParticipants = document.getElementById(
+        "summary-participants"
+      );
+      const summaryTotal = document.getElementById("summary-total");
+      const bookingForm = document.getElementById("bookingForm");
+      const confirmation = document.getElementById("confirmation");
+      const content = document.querySelector(".content");
+
+      let selectedAdventure = document.querySelector(
+        ".adventure-card.selected"
+      );
+      let basePrice = parseInt(selectedAdventure.getAttribute("data-price"));
+
+      adventureCards.forEach((card) => {
+        card.addEventListener("click", () => {
+          adventureCards.forEach((c) => c.classList.remove("selected"));
+          card.classList.add("selected");
+          selectedAdventure = card;
+
+          basePrice = parseInt(card.getAttribute("data-price"));
+          updateSummary();
+
+          summaryAdventure.textContent = card.querySelector("h3").textContent;
+          summaryDuration.textContent = card
+            .querySelector(".adventure-details span")
+            .textContent.replace("Duration: ", "");
+        });
+      });
+
+      participantsSelect.addEventListener("change", updateSummary);
+
+      function updateSummary() {
+        const participants = parseInt(participantsSelect.value) || 1;
+        summaryParticipants.textContent = participants;
+
+        const total = basePrice * participants;
+        summaryTotal.textContent = "$" + total;
+      }
+
+      bookingForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        content.style.display = "none";
+        confirmation.style.display = "block";
+      });
+
+      function resetForm() {
+        content.style.display = "flex";
+        confirmation.style.display = "none";
+        bookingForm.reset();
+
+        adventureCards.forEach((card) => card.classList.remove("selected"));
+        adventureCards[0].classList.add("selected");
+        selectedAdventure = adventureCards[0];
+        basePrice = parseInt(selectedAdventure.getAttribute("data-price"));
+        updateSummary();
+
+        summaryAdventure.textContent =
+          selectedAdventure.querySelector("h3").textContent;
+        summaryDuration.textContent = selectedAdventure
+          .querySelector(".adventure-details span")
+          .textContent.replace("Duration: ", "");
+      }
+
+      const today = new Date().toISOString().split("T")[0];
+      document.getElementById("startDate").min = today;
+
+      document
+        .getElementById("startDate")
+        .addEventListener("change", function () {
+          document.getElementById("endDate").min = this.value;
+        });
+
+      updateSummary();
+    </script>
+  </body>
+</html>
